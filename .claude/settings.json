@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python scripts/alpaca.py:*)",
+      "Bash(python scripts/perplexity.py:*)",
+      "Bash(python scripts/clickup.py:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(git status)",
+      "Bash(git log:*)",
+      "Bash(git diff:*)",
+      "Read(*)",
+      "Edit(memory/*)",
+      "Edit(routines/*)",
+      "Write(memory/*)"
+    ]
+  }
+}
